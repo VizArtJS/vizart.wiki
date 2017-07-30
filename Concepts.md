@@ -56,7 +56,7 @@ Base options that are applied to all chart data:
 }
 ```
 
-#API
+# API
 
 ## Constructor:initialize a chart with domId and declarative options
 ```
