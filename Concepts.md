@@ -1,6 +1,6 @@
 # Options
 Base options that are applied to all chart data:
-``
+`
 {
     // v1.0
     chart: {
@@ -63,5 +63,5 @@ Base options that are applied to all chart data:
     legend: {
         enabled: false,
     }
-``
+`
 
