@@ -38,11 +38,12 @@ Base options that are applied to all chart data:
         selection: null,
     },
     color: {
-        schema : '', // string or array
-        type: '',
-        kmeans: true,
+        schema : '',
+        type: '', 
+        kmeans: true, 
     },
     plots: {
+        // chart's exclusive options
     },
     tooltip: {
         className: null,
@@ -50,17 +51,7 @@ Base options that are applied to all chart data:
         duration: 500,
         formatter:  ()=> { }
     },
-    data: {},
+    data: null,
 
-    // v2.0
-    title: {
-        enabled: false,
-        text: null,
-        style: '',
-        align: "center"
-    },
-
-    legend: {
-        enabled: false,
-    }
+}
 ```
