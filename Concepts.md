@@ -1,5 +1,5 @@
 # Options
-Base options that are applied to all chart data:
+Options of charts inherit from base option:
 ```
 {
     // v1.0
@@ -56,7 +56,7 @@ Base options that are applied to all chart data:
 }
 ```
 
-Please check charts' exclusive options in pages of VizArt modules
+Please check charts' exclusive options in VizArt modules' pages
 
 # API
 
