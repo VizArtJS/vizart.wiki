@@ -56,6 +56,8 @@ Base options that are applied to all chart data:
 }
 ```
 
+Please check charts' exclusive options in pages of VizArt modules
+
 # API
 
 ## Constructor
