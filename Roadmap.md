@@ -1,4 +1,3 @@
-TBD
 
 # Scheduled Releases
 * Release 1.0.0 source code is ready
