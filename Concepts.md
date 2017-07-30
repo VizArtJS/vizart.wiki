@@ -58,7 +58,8 @@ Base options that are applied to all chart data:
 
 # API
 
-## Constructor:initialize a chart with domId and declarative options
+## Constructor
+initialize a chart with domId and declarative options
 ```
 let _opt = {
   ...
@@ -72,7 +73,8 @@ You only need to provide essential options. [Demo](https://vizartjs.github.io/de
 ```
 _chart.render(data)
 ```
-## update(): change a chart on the fly
+## update()
+changes a chart on the fly
 ```
 let _opt = _chart.options();
 _opt.plots.opacityArea = o.4
