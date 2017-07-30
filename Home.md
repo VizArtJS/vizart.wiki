@@ -1,1 +1,1 @@
-Welcome to the vizart wiki!
+[Concepts](./Concepts)
