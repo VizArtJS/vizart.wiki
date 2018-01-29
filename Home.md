@@ -5,5 +5,5 @@ Please go to each sub-project's wiki page for API documentation
 * [vizart hierarchy](https://github.com/VizArtJS/vizart-hierarchy/wiki)
 * [vizart geo](https://github.com/VizArtJS/vizart-geo/wiki)
 * [vizart core](https://github.com/VizArtJS/vizart-core/wiki)
-# Concepts
-
+# [Concepts](./Concepts) 
+for general API design principles
