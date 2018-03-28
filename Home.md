@@ -11,4 +11,3 @@ Please go to each sub-project's wiki page for API documentation
 | Page                | Description  |
 | :------------------ | :------------|
 | [[Concepts]]   | general API design principles.|
-| [[Roadmap]]   | Top-level visualization properties.|
