@@ -63,10 +63,10 @@ Please check charts' exclusive options in VizArt modules' pages
 ## Constructor
 initialize a chart with domId and declarative options
 ```
-let _opt = {
+const opt = {
   ...
 };
-const _chart = new Chord('#chart', _opt)
+const chart = chord('#chart', _opt)
 ```
 You only need to provide essential options. [Demo](https://vizartjs.github.io/demo.html) is a good place to check essential options for all charts. You may check up Documentation of each component for full option spec so as to control more chart behaviours.
 
