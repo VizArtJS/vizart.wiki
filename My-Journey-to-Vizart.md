@@ -1,8 +1,9 @@
-1. Background
-2. Milestone 1: Single Giant Project, Built with Webpack
-3. Milestone 2: Modular Projects. ES6 Class. Built with Rollup
-4. Milestone 3: From SVG to Canvas
-5. Milestone 4: Object Composition
+# Background
+# A Journey to Better Coding
+## Milestone 1: Single Giant Project, Built with Webpack
+## Milestone 2: Modular Projects. ES6 Class. Built with Rollup
+## Milestone 3: From SVG to Canvas
+## Milestone 4: Object Composition
 
 # Design Alternatives:
 ## Performance: SVG, Canvas and WebGL
