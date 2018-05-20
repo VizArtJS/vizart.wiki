@@ -6,6 +6,8 @@ Please go to each sub-project's wiki page for API documentation
 * [vizart geo](https://github.com/VizArtJS/vizart-geo/wiki)
 * [vizart core](https://github.com/VizArtJS/vizart-core/wiki)
 
+# Demo
+[Vizart Demo](https://vizartjs.github.io/demo.html)
 # Documentation
 
 | Page                | Description  |
